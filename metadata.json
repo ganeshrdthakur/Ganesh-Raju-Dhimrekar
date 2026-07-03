@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Aloha Browser Lite",
+  "description": "A lightweight web browser with a built-in free VPN, ad/tracker blocker, real-time privacy dashboard, offline download manager, and link extraction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
